@@ -75,11 +75,11 @@
     "kakao": "https://kko.to/xsoRS-F9cV"
   },
   "hero": {
-    "bg": "images/hero-background.svg",
-    "photo": "images/photo-placeholder.svg",
-    "object": "images/hero-decoration.svg"
+    "bg": "images/uploads/1796229764240-1.png",
+    "photo": "images/uploads/1796229766149-2.jpg",
+    "object": "images/uploads/1796229766700-3.png"
   },
-  "thanksImage": "images/thanks-placeholder.svg",
+  "thanksImage": "images/uploads/1796229767246-4.jpg",
   "message": [
     "부모라는 이름을 선물하고",
     "큰 사랑과 감사를 가르쳐준 우리 채윤이가",
