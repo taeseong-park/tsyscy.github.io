@@ -12,7 +12,15 @@
     "growthTitle": "성장일기",
     "eventEyebrow": "INVITATION",
     "eventTitle": "돌잔치 안내",
-    "calendarWeekdays": ["일", "월", "화", "수", "목", "금", "토"],
+    "calendarWeekdays": [
+      "일",
+      "월",
+      "화",
+      "수",
+      "목",
+      "금",
+      "토"
+    ],
     "countdownDays": "DAYS",
     "countdownHours": "HOURS",
     "countdownMinutes": "MIN",
@@ -79,7 +87,7 @@
     "그동안 사랑을 베풀어 주신 분들께",
     "감사의 마음을 전하기 위해",
     "조촐한 자리를 마련하였습니다.",
-    "바쁘시더라도 참석해 주시면", 
+    "바쁘시더라도 참석해 주시면",
     "큰 기쁨이 되겠습니다."
   ],
   "parents": [
@@ -95,8 +103,16 @@
     }
   ],
   "story": [
-    { "date":"2025-12-12T12:00:00+09:00", "title":"딱붙아 반가워!", "image":"https://g-day.co.kr/kr/mobile/popup/data/tmpimg/GREW/202612/17962183450362.webp" }
-
+    {
+      "date": "2025-12-12",
+      "title": "딱붙아 반가워!",
+      "image": "https://g-day.co.kr/kr/mobile/popup/data/tmpimg/GREW/202612/17962183450362.webp"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "300일",
+      "image": "images/uploads/1796229636404-1.jpg"
+    }
   ],
   "family": [],
   "qna": null,
@@ -105,8 +121,14 @@
   "gallery": [],
   "youtubeId": "내꺼 youtube url 비공개 넣기",
   "transport": [
-    { "icon": "🚈", "text": "지하철 1,4호선 금정역 1번 출구에서 도보 10분 거리" },
-    { "icon": "🚗", "text": "주차장 이용 가능 (주차권 제공)" }
+    {
+      "icon": "🚈",
+      "text": "지하철 1,4호선 금정역 1번 출구에서 도보 10분 거리"
+    },
+    {
+      "icon": "🚗",
+      "text": "주차장 이용 가능 (주차권 제공)"
+    }
   ],
   "info": [],
   "accounts": [],
