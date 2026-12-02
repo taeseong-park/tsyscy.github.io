@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf5">
+  <meta name="description" content="소중한 첫 번째 생일에 초대합니다.">
+  <title>채윤이의 첫 번째 생일에 초대합니다</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="app" class="page" aria-live="polite">
+    <p class="loading-note">초대장을 준비하고 있어요.</p>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="lightbox" class="lightbox" aria-label="사진 크게 보기" aria-modal="true" role="dialog" hidden>
+    <button class="lightbox-close" type="button" aria-label="닫기">×</button>
+    <button class="lightbox-prev" type="button" aria-label="이전 사진">❮</button>
+    <img class="lightbox-image" alt="">
+    <button class="lightbox-next" type="button" aria-label="다음 사진">❯</button>
+    <p class="lightbox-count"></p>
+  </div>
+  <audio id="bgm" loop></audio>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

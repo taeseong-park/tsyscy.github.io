@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#f9e9dc"/><stop offset="1" stop-color="#e8c5b5"/></linearGradient></defs>
+  <rect width="600" height="800" rx="24" fill="url(#g)"/>
+  <circle cx="300" cy="330" r="142" fill="#fff8ed" opacity=".58"/>
+  <path d="M300 420s-117-68-117-151c0-65 81-82 117-27 36-55 117-38 117 27 0 83-117 151-117 151z" fill="#c98e82"/>
+  <text x="300" y="580" text-anchor="middle" fill="#77594e" font-family="serif" font-size="34">고맙습니다</text>
+  <text x="300" y="625" text-anchor="middle" fill="#77594e" font-family="sans-serif" font-size="17">소중한 날 함께해 주셔서 감사해요</text>
+</svg>

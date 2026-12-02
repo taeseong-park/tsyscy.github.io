@@ -1,0 +1,120 @@
+{
+  "baby": {
+    "name": "채윤",
+    "fullName": "박채윤"
+  },
+  "copy": {
+    "coverKicker": "OUR LITTLE ONE TURNS ONE",
+    "greetingEyebrow": "WELCOME",
+    "greetingTitle": "{{name}}이의 첫 번째 생일에 초대합니다.",
+    "contactButton": "연락하기",
+    "growthEyebrow": "GROWTH DIARY",
+    "growthTitle": "성장일기",
+    "eventEyebrow": "INVITATION",
+    "eventTitle": "돌잔치 안내",
+    "calendarWeekdays": ["일", "월", "화", "수", "목", "금", "토"],
+    "countdownDays": "DAYS",
+    "countdownHours": "HOURS",
+    "countdownMinutes": "MIN",
+    "countdownSeconds": "SEC",
+    "countdownRemaining": "{{fullName}}♥의 첫 번째 생일이 {{days}}일 남았습니다.",
+    "countdownComplete": "♥ {{fullName}}의 생일파티가 마무리 되었습니다. ♥",
+    "familyEyebrow": "INTRODUCTION",
+    "familyTitle": "우리 가족을 소개합니다.",
+    "galleryEyebrow": "GALLERY",
+    "galleryTitle": "갤러리",
+    "galleryEmpty": "소중한 순간의 사진을 관리자에서 추가해 주세요.",
+    "galleryMore": "더보기 ({{shown}} / {{total}})",
+    "videoEyebrow": "VIDEO",
+    "videoTitle": "행복한 기적의 시작",
+    "locationEyebrow": "LOCATION",
+    "locationTitle": "오시는 길",
+    "naverMapButton": "네이버 지도",
+    "kakaoMapButton": "카카오맵",
+    "locationPhoneButton": "안내 전화",
+    "infoEyebrow": "INFORMATION",
+    "infoTitle": "안내사항",
+    "guestbookEyebrow": "GUESTBOOK",
+    "guestbookDefaultTitle": "축하 메시지",
+    "guestbookNote": "축하의 마음을 전해 주세요.",
+    "guestbookButton": "작성하기",
+    "accountsEyebrow": "THANKS TO",
+    "accountsTitle": "마음 전하실 곳",
+    "accountsIntro": "멀리서도 축하의 마음을 전하고 싶으신 분들을 위해 계좌번호를 안내드립니다.\n소중한 축하를 보내주셔서 감사드립니다.",
+    "accountsButton": "계좌번호",
+    "copyButton": "복사",
+    "rsvpEyebrow": "R / S / V / P",
+    "rsvpTitle": "참석 의사 전달",
+    "rsvpNote": "돌잔치에 참석해주시는 모든 분들을 더욱 특별하게 모시고자 하오니,\n참석 여부 전달을 부탁드립니다.",
+    "rsvpButton": "전달하기",
+    "shareButton": "링크 복사 / 공유",
+    "rsvpSmsBody": "[{{name}} 첫 생일] 참석 여부 / 성함 / 인원:",
+    "footerMessage": "첫 돌잔치에 와주셔서 감사합니다.",
+    "adminLink": "초대장 관리자",
+    "callButton": "전화",
+    "smsButton": "문자"
+  },
+  "event": {
+    "date": "2026-12-12T12:00:00+09:00",
+    "place": "시그니처 파티플레이스 안양점",
+    "address": "경기 안양시 동안구 엘에스로 142 금정역SKV1센터 6층 604호",
+    "lat": 37.3743386,
+    "lng": 126.9469683,
+    "phone": "0507-1389-0985"
+  },
+  "mapLinks": {
+    "naver": "https://map.naver.com/p/entry/place/1586581333",
+    "kakao": "https://kko.to/xsoRS-F9cV"
+  },
+  "hero": {
+    "bg": "images/hero-background.svg",
+    "photo": "images/photo-placeholder.svg",
+    "object": "images/hero-decoration.svg"
+  },
+  "thanksImage": "images/thanks-placeholder.svg",
+  "message": [
+    "부모라는 이름을 선물하고",
+    "큰 사랑과 감사를 가르쳐준 우리 채윤이가",
+    "벌써 첫 번째 생일을 맞이하게 되었습니다.",
+    "그동안 사랑을 베풀어 주신 분들께",
+    "감사의 마음을 전하기 위해",
+    "조촐한 자리를 마련하였습니다.",
+    "바쁘시더라도 참석해 주시면", 
+    "큰 기쁨이 되겠습니다."
+  ],
+  "parents": [
+    {
+      "role": "아빠",
+      "name": "박태성",
+      "phone": "010-6288-0583"
+    },
+    {
+      "role": "엄마",
+      "name": "김예슬",
+      "phone": "010-7345-7656"
+    }
+  ],
+  "story": [
+    { "date":"2025-12-12T12:00:00+09:00", "title":"딱붙아 반가워!", "image":"https://g-day.co.kr/kr/mobile/popup/data/tmpimg/GREW/202612/17962183450362.webp" }
+
+  ],
+  "family": [],
+  "qna": null,
+  "galleryPageSize": 9,
+  "galleryMax": 50,
+  "gallery": [],
+  "youtubeId": "내꺼 youtube url 비공개 넣기",
+  "transport": [
+    { "icon": "🚈", "text": "지하철 1,4호선 금정역 1번 출구에서 도보 10분 거리" },
+    { "icon": "🚗", "text": "주차장 이용 가능 (주차권 제공)" }
+  ],
+  "info": [],
+  "accounts": [],
+  "rsvp": {
+    "formUrl": "",
+    "smsTo": ""
+  },
+  "guestbookTitle": "생일 축하해 채윤아",
+  "guestbookUrl": "",
+  "bgm": ""
+}

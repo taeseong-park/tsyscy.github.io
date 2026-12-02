@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf5">
+  <title>초대장 관리자</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+  <main class="admin-page">
+    <header class="admin-header">
+      <a class="admin-back" href="index.html">← 초대장 보기</a>
+      <span class="eyebrow">INVITATION STUDIO</span>
+      <h1>초대장 관리자</h1>
+      <p>GitHub 저장소 쓰기 권한을 확인한 뒤 초대장을 편집할 수 있습니다.</p>
+    </header>
+    <section id="admin-auth" class="panel">
+      <h2>관리자 인증</h2>
+      <p class="admin-help">해당 GitHub 저장소에 쓰기 권한이 있는 Fine-grained 토큰으로 인증하세요. 토큰은 저장하지 않고 현재 탭에서만 사용합니다.</p>
+      <div class="publish-grid">
+        <label>GitHub 저장소 <input id="auth-repo" type="text" placeholder="계정명/저장소명" autocomplete="off"></label>
+        <label>Fine-grained 토큰 <input id="auth-token" type="password" placeholder="Contents 읽기 및 쓰기 권한" autocomplete="off"></label>
+      </div>
+      <div class="admin-actions">
+        <button id="authenticate" class="button button-primary" type="button">GitHub 계정 확인</button>
+      </div>
+      <p id="auth-status" class="admin-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="admin-publish panel" hidden>
+      <h2>저장 및 게시</h2>
+      <p class="admin-help">이미지는 최적화 후 <code>images/uploads/</code>에 추가되고, 설정 경로도 함께 갱신되어 한 번의 커밋으로 게시됩니다.</p>
+      <div class="publish-grid">
+        <label>인증된 저장소 <input id="repo" type="text" readonly></label>
+      </div>
+      <div class="admin-actions">
+        <button id="preview-save" class="button button-outline" type="button">브라우저 미리보기 저장</button>
+        <button id="preview-clear" class="button button-outline" type="button">미리보기 초기화</button>
+        <button id="publish" class="button button-primary" type="button">GitHub에 게시</button>
+        <button id="export" class="button button-outline" type="button">JSON 내보내기</button>
+        <label class="button button-outline import-button">JSON 불러오기<input id="import" type="file" accept="application/json,.json" hidden></label>
+        <button id="logout" class="button button-outline" type="button">잠금</button>
+      </div>
+      <p id="admin-status" class="admin-status" role="status" aria-live="polite"></p>
+    </section>
+    <form id="editor" class="editor" autocomplete="off">
+      <p class="loading-note">설정을 불러오는 중입니다.</p>
+    </form>
+    <footer class="admin-footer">GitHub Pages는 정적 호스팅이므로 HTML 파일 자체를 비공개로 만들 수는 없습니다. 편집 및 게시 권한은 GitHub 저장소 쓰기 권한으로 확인합니다. 토큰을 코드에 입력하거나 저장소에 저장하지 마세요.</footer>
+  </main>
+  <script src="js/admin.js" defer></script>
+</body>
+</html>
