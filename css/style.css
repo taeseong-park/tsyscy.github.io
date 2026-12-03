@@ -224,6 +224,15 @@ a { color: inherit; }
 .admin-status { min-height: 1.5em; margin: 10px 0 0; color: var(--accent-dark); font-size: 12px; }
 .admin-status.is-error { color: #b03939; }
 .editor-group h2 { margin: 0 0 14px; font-size: 16px; }
+.editor-page-heading { margin: 0 0 16px; padding: 4px 2px; }
+.editor-page-heading a { color: var(--accent-dark); font-size: 12px; text-decoration: none; }
+.editor-page-heading h2 { margin: 8px 0 0; font-size: 20px; }
+.editor-page-heading p { margin: 3px 0 0; color: var(--muted); font-size: 12px; }
+.editor-home { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.editor-home-card { display: grid; gap: 3px; padding: 15px; border: 1px solid #eee4dc; border-radius: 12px; color: inherit; background: #fffdfa; text-decoration: none; transition: border-color .2s, transform .2s; }
+.editor-home-card:hover { border-color: var(--pink); transform: translateY(-1px); }
+.editor-home-card strong { color: var(--accent-dark); font-size: 13px; }
+.editor-home-card span { color: var(--muted); font-size: 11px; }
 .editor-fields { display: grid; gap: 13px; }
 .editor-object { display: grid; gap: 11px; padding: 14px; border: 1px solid #f0e7e1; border-radius: 12px; background: #fffdfa; }
 .editor-object-title { margin: 0; color: var(--accent-dark); font-size: 13px; font-weight: 600; }
@@ -252,6 +261,7 @@ a { color: inherit; }
   .story-item { gap: 18px; }
   .contact-row, .account-row { padding-inline: 11px; }
   .contact-links .button { padding-inline: 9px; }
+  .editor-home { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

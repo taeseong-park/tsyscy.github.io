@@ -32,6 +32,15 @@
     accounts: { who: "", bank: "", number: "" },
     gallery: ""
   };
+  const editorPages = [
+    { key: "story", title: "성장일기", description: "성장일기 항목과 사진을 관리합니다." },
+    { key: "gallery", title: "갤러리", description: "갤러리 사진을 추가하고 순서를 관리합니다." },
+    { key: "hero", title: "표지 이미지", description: "초대장 표지에 표시할 이미지를 관리합니다." },
+    { key: "thanksImage", title: "감사인사 사진", description: "감사 인사 영역에 표시할 사진을 관리합니다." },
+    { key: "message", title: "초대 문구", description: "초대 문구를 한 입력란에 여러 줄로 작성합니다." },
+    { key: "other", title: "기타 설정", description: "나머지 초대장 설정을 관리합니다." }
+  ];
+  const dedicatedPageKeys = new Set(["story", "gallery", "hero", "thanksImage", "message"]);
   let config;
   let isBusy = false;
   let githubToken = "";
@@ -70,6 +79,10 @@
 
   function renderField(key, value, path, depth) {
     const title = labelFor(key, path);
+    if (path === "message") {
+      const message = Array.isArray(value) ? value.join("\n") : String(value || "");
+      return `<label class="field-control"><span class="field-label">${escapeHtml(title)}</span><textarea data-path="message" rows="10" placeholder="한 줄에 문장 하나씩 입력하세요.">${escapeHtml(message)}</textarea></label>`;
+    }
     if (key === "qna") {
       const enabled = value !== null;
       return `<div class="field-control"><label class="editor-toggle"><input type="checkbox" data-enable-qna="${escapeHtml(path)}"${enabled ? " checked" : ""}> 가족 Q&A 사용</label>${enabled ? renderObject(value, path, title, depth + 1) : ""}</div>`;
@@ -120,7 +133,26 @@
   }
 
   function renderEditor() {
-    editor.innerHTML = Object.keys(config).map((key) => renderField(key, config[key], key, 0)).join("");
+    const pageKey = location.hash.slice(1) || "home";
+    const page = editorPages.find((item) => item.key === pageKey);
+    if (!page) {
+      editor.innerHTML = `<section class="editor-group"><h2>편집 메뉴</h2><p>관리할 항목을 선택해 주세요.</p><div class="editor-home">${editorPages.map((item) => `<a class="editor-home-card" href="#${item.key}"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.description)}</span></a>`).join("")}</div></section>`;
+      return;
+    }
+
+    let fields;
+    if (page.key === "other") {
+      fields = Object.keys(config).filter((key) => !dedicatedPageKeys.has(key))
+        .map((key) => renderField(key, config[key], key, 0)).join("");
+      fields = `<section class="editor-group"><h2>${escapeHtml(page.title)}</h2><div class="editor-fields">${fields}</div></section>`;
+    } else if (page.key === "hero") {
+      fields = renderObject(config.hero, "hero", page.title, 1);
+    } else if (page.key === "thanksImage") {
+      fields = `<section class="editor-group"><h2>${escapeHtml(page.title)}</h2><div class="editor-fields">${renderField(page.key, config[page.key], page.key, 0)}</div></section>`;
+    } else {
+      fields = `<section class="editor-group"><h2>${escapeHtml(page.title)}</h2><div class="editor-fields">${renderField(page.key, config[page.key], page.key, 0)}</div></section>`;
+    }
+    editor.innerHTML = `<section class="editor-page-heading"><a href="#home">← 편집 메뉴</a><h2>${escapeHtml(page.title)}</h2><p>${escapeHtml(page.description)}</p></section>${fields}`;
   }
 
   function defaultItem(path) {
@@ -308,7 +340,7 @@
     if (path) {
       const previous = getAt(config, path);
       const value = typeof previous === "number" && event.target.value.trim() !== "" ? Number(event.target.value) : event.target.value;
-      setAt(config, path, value);
+      setAt(config, path, path === "message" && Array.isArray(previous) ? value.split(/\r?\n/) : value);
       if (isImageField(path, path.split(".").pop())) {
         const preview = event.target.closest(".image-control")?.querySelector(".image-preview");
         if (preview) preview.src = safePreviewUrl(value);
@@ -419,6 +451,8 @@
       event.target.value = "";
     }
   });
+
+  window.addEventListener("hashchange", renderEditor);
 
   async function init() {
     try {
